@@ -1,0 +1,67 @@
+/* Write your CSS here */
+.container {
+  background-color: #ffd569;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Roboto';
+}
+.sub-container {
+  background-color: #ffffff;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.img {
+  width: 40%;
+  box-shadow: 0 2.8px 2.2px rgba(0, 0, 0, 0.12);
+  margin: 0 auto;
+  display: block;
+  padding: 10px;
+}
+
+.button {
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  outline: none;
+  margin: 0 auto;
+  display: block;
+  border: none;
+  height: 20px;
+  width: 70px;
+  font-size: 10px;
+  font-family: 'Roboto';
+  border-radius: 2px;
+}
+.heading {
+  font-size: 17px;
+  font-family: 'Roboto';
+}
+span {
+  color: #ffd569;
+}
+@media screen and (min-width: 768px) {
+  .container{
+    padding: 40px;
+  }
+  .mid {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+  }
+  .img{
+    width: 80%;
+  }
+  .heading{
+    font-size: 40px;
+  }
+  .button{
+    height: 30px;
+    width: 100px;
+    font-size: 17px;
+  }
+}
